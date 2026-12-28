@@ -1,0 +1,48 @@
+{
+ "name": "Cerebrou: quiz de anatomia e saúde",
+ "short_name": "Cerebrou",
+ "description": "Quiz grátis de anatomia, fisiologia, enfermagem e outras matérias da saúde, com explicação e fonte em cada questão. Funciona sem internet.",
+ "lang": "pt-BR",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#8f1a33",
+ "theme_color": "#8f1a33",
+ "categories": [
+  "education",
+  "medical"
+ ],
+ "icons": [
+  {
+   "src": "icones/icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/mascara-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Simulado",
+   "url": "./#simulado"
+  },
+  {
+   "name": "Mapa do corpo",
+   "url": "./#mapa"
+  },
+  {
+   "name": "Revisão",
+   "url": "./#revisao"
+  }
+ ]
+}
