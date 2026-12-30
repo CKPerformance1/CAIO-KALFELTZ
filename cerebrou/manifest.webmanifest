@@ -1,7 +1,7 @@
 {
  "name": "Cerebrou: quiz de anatomia e saúde",
  "short_name": "Cerebrou",
- "description": "Quiz grátis de anatomia, fisiologia, enfermagem e outras matérias da saúde, com explicação e fonte em cada questão. Funciona sem internet.",
+ "description": "Quiz grátis de anatomia e saúde, provas do ENEM com nota e simulado no formato da ACAFE. Explicação e fonte em cada questão. Funciona sem internet.",
  "lang": "pt-BR",
  "dir": "ltr",
  "start_url": "./",
@@ -32,6 +32,10 @@
   }
  ],
  "shortcuts": [
+  {
+   "name": "Provas do ENEM",
+   "url": "./#provas"
+  },
   {
    "name": "Simulado",
    "url": "./#simulado"
